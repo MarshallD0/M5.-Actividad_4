@@ -1,0 +1,27 @@
+# Node
+node_modules/
+dist/
+dist-ssr/
+
+# Java / Maven
+backend/target/
+*.jar
+*.class
+
+# IDE
+.vscode/
+.idea/
+*.iml
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+Thumbs.db
